@@ -4,6 +4,8 @@
 
 所有包/目录直接同类源码最多 20 个，测试、声明与第一方生成文件合并计数；设计时按职责划分子包，遵守 [统一目录规范](../directory-structure.md)
 
+代码注释、调用契约及 unsafe 安全说明见 [Rust 注释与 API 文档](rust-comments.md)。
+
 ## R01 类型与所有权
 
 - 读取 edition、MSRV、features、目标三元组和锁文件策略，单文件最多 360 行
@@ -43,6 +45,8 @@
 - `select!` 等组合检查分支取消、饥饿与重复执行，不能仅证明 happy path
 
 ## R05 验证
+
+工作区 lint、特性矩阵、专项测试、异步关闭及依赖审查见 [Rust 工程实践](rust-engineering.md)。
 
 ```text
 cargo fmt --check

@@ -41,6 +41,8 @@ Read only the language and task references you need. Request Chinese when invoki
 | Kotlin | [English](languages/kotlin.md) | [简体中文](zh-CN/languages/kotlin.md) |
 | Python | [English](languages/python.md) | [简体中文](zh-CN/languages/python.md) |
 | Rust | [English](languages/rust.md) | [简体中文](zh-CN/languages/rust.md) |
+| Rust comments and API documentation | [English](languages/rust-comments.md) | [简体中文](zh-CN/languages/rust-comments.md) |
+| Rust engineering practices | [English](languages/rust-engineering.md) | [简体中文](zh-CN/languages/rust-engineering.md) |
 | SQL and database dialects | [English](languages/sql.md) | [简体中文](zh-CN/languages/sql.md) |
 | Swift | [English](languages/swift.md) | [简体中文](zh-CN/languages/swift.md) |
 | TypeScript | [English](languages/typescript.md) | [简体中文](zh-CN/languages/typescript.md) |

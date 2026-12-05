@@ -85,3 +85,13 @@ Trail of Bits 的相关内容采用 CC-BY-SA-4.0，未复制纳入本项目。Ve
 - [obra/superpowers · MIT](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/LICENSE)
 - [dsifry/metaswarm · MIT](https://github.com/dsifry/metaswarm/blob/1ca18ad49e9c056e44694ff7570a2f6baded26bc/LICENSE)
 - [awslabs/cli-agent-orchestrator · Apache-2.0](https://github.com/awslabs/cli-agent-orchestrator/blob/13a73beb7b3f5372f98ede3bacc5da4730b44aba/LICENSE)
+
+## Rust engineering sources
+
+双语工程规范融合以下来源的实践。 [Rust 工程实践](references/zh-CN/languages/rust-engineering.md)
+
+- [apollographql/skills · MIT](https://github.com/apollographql/skills/blob/02e1fc572a830921a7109d34b566289d05117389/LICENSE)
+- [rewrite-rs/skills · BSD-3-Clause](https://github.com/rewrite-rs/skills/blob/3401e9684565e101c8da6c196f66c01160f77c9a/LICENSE)
+- [Jeffallan/claude-skills · MIT](https://github.com/Jeffallan/claude-skills/blob/e03fbee5ab93d4172dedad0019211b9ca9af5ed2/LICENSE)
+- [wshobson/agents · MIT](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/LICENSE)
+- [actionbook/rust-skills · 未发现仓库许可文件](https://github.com/actionbook/rust-skills/blob/5c40d3ad785193231b7d0dbfb8e1eb447e5edd94/skills/coding-guidelines/SKILL.md)

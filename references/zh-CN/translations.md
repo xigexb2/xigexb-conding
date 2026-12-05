@@ -41,6 +41,8 @@
 | Kotlin | [English](../languages/kotlin.md) | [简体中文](languages/kotlin.md) |
 | Python | [English](../languages/python.md) | [简体中文](languages/python.md) |
 | Rust | [English](../languages/rust.md) | [简体中文](languages/rust.md) |
+| Rust 注释与 API 文档 | [English](../languages/rust-comments.md) | [简体中文](languages/rust-comments.md) |
+| Rust 工程实践 | [English](../languages/rust-engineering.md) | [简体中文](languages/rust-engineering.md) |
 | SQL 与数据库方言 | [English](../languages/sql.md) | [简体中文](languages/sql.md) |
 | Swift | [English](../languages/swift.md) | [简体中文](languages/swift.md) |
 | TypeScript | [English](../languages/typescript.md) | [简体中文](languages/typescript.md) |

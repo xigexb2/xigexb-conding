@@ -2,6 +2,11 @@
 
 **English** | [简体中文](CHANGELOG.zh-CN.md) | [Standards index](references/translations.md)
 
+## 1.2.9 — 2026-12-05
+
+- Adapt five Rust skill sources into guidance for workspace lints, feature matrices, API reviews, async shutdown, specialized verification, and dependency governance.
+- Add bilingual Rust comment and rustdoc guidance for API contracts, unsafe justifications, async cancellation, and doctests. Require file headers, function and static-item documentation, and concise comments for key logic.
+
 ## 1.2.8 — 2026-12-05
 
 - Add bilingual UI rules for duration formatting, automatic unit scaling, and digits `0–9`.

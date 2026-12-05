@@ -3,7 +3,7 @@ name: xigexb-coding
 description: 按 xigexb 的编码习惯与语言官方约定设计、实现、重构和审查软件；覆盖 Java、Go、Rust、C、C++、Python、JavaScript、TypeScript、Vue，以及架构、算法、系统底层、数据库、协议、Web 与移动端体验、性能和交付验证。用于实际研发任务，按语言和任务加载参考规范
 license: MIT
 metadata:
-  version: "1.2.8"
+  version: "1.2.9"
 ---
 
 # xigexb Coding
@@ -66,7 +66,7 @@ metadata:
 | iOS、Android、跨端与小程序 | [移动端与平台设计](references/zh-CN/product/mobile.md) |
 | Java | [Java](references/zh-CN/languages/java.md) |
 | Go | [Go](references/zh-CN/languages/go.md) |
-| Rust | [Rust](references/zh-CN/languages/rust.md) |
+| Rust | [Rust](references/zh-CN/languages/rust.md), [Rust 工程实践](references/zh-CN/languages/rust-engineering.md), [Rust 注释与 API 文档](references/zh-CN/languages/rust-comments.md) |
 | C | [C](references/zh-CN/languages/c.md) |
 | C++ | [C++](references/zh-CN/languages/cpp.md) |
 | Python | [Python](references/zh-CN/languages/python.md) |

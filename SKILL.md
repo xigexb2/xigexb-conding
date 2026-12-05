@@ -3,7 +3,7 @@ name: xigexb-coding
 description: Design, implement, refactor, and review software using xigexb conventions and official language contracts. Apply task-specific references for architecture, concurrency, performance, security, databases, protocols, UI, mobile, systems, embedded, and hardware engineering.
 license: MIT
 metadata:
-  version: "1.2.8"
+  version: "1.2.9"
 ---
 
 # xigexb Coding
@@ -66,7 +66,7 @@ English is the default. When Chinese is requested, use [the Chinese entry](SKILL
 | iOS, Android, cross-platform, mini-programs | [Mobile](references/product/mobile.md) |
 | Java | [Java](references/languages/java.md) |
 | Go | [Go](references/languages/go.md) |
-| Rust | [Rust](references/languages/rust.md) |
+| Rust | [Rust](references/languages/rust.md), [Rust engineering practices](references/languages/rust-engineering.md), [Rust comments and API documentation](references/languages/rust-comments.md) |
 | C | [C](references/languages/c.md) |
 | C++ | [C++](references/languages/cpp.md) |
 | Python | [Python](references/languages/python.md) |

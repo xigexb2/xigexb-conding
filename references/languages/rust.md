@@ -4,6 +4,8 @@
 
 Each package/directory directly owns at most 20 same-family source files, including tests, declarations, and first-party generated files. Design cohesive subpackages according to the [shared directory standards](../directory-structure.md).
 
+See [Rust comments and API documentation](rust-comments.md) for comment forms, API contracts, and unsafe justifications.
+
 ## R01 Types and ownership
 
 - Inspect edition, MSRV, features, targets, lockfile policy; each file at most 360 lines
@@ -43,6 +45,8 @@ Each package/directory directly owns at most 20 same-family source files, includ
 - Review select! cancellation, starvation, duplicate execution beyond happy paths
 
 ## R05 Verification
+
+See [Rust engineering practices](rust-engineering.md) for workspace lints, feature matrices, specialized tests, async shutdown, and dependency review.
 
 ```text
 cargo fmt --check
