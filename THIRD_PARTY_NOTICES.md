@@ -95,3 +95,12 @@ The bilingual engineering guide incorporates practices from these sources. [Rust
 - [Jeffallan/claude-skills · MIT](https://github.com/Jeffallan/claude-skills/blob/e03fbee5ab93d4172dedad0019211b9ca9af5ed2/LICENSE)
 - [wshobson/agents · MIT](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/LICENSE)
 - [actionbook/rust-skills · no repository license file found](https://github.com/actionbook/rust-skills/blob/5c40d3ad785193231b7d0dbfb8e1eb447e5edd94/skills/coding-guidelines/SKILL.md)
+
+## Language documentation and ecosystem sources
+
+The language chapters summarize reviewed upstream practices in original wording. Pinned links appear in the individual entries. [Language documentation and ecosystems](references/languages/documentation.md)
+
+- [Jeffallan/claude-skills · MIT](https://github.com/Jeffallan/claude-skills/blob/e03fbee5ab93d4172dedad0019211b9ca9af5ed2/LICENSE)
+- [wshobson/agents · MIT](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/LICENSE)
+- [antfu/skills](https://github.com/antfu/skills/tree/891e3274dce6202665d6ad8bf5c5e629c102f31f)
+- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance/tree/9eb7c2884b645e85d6da1731fcaa96f5146f01a6)
